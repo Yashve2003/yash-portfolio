@@ -3,16 +3,16 @@ import { motion } from "framer-motion";
 
 function Projects() {
   const projects = [
-{
-  title: "Forge Fitness",
-  category: "Fitness / Gym Website",
-  image: "/projects/forge-fitness.png",
-  description:
-    "A modern gym website featuring fitness programs, membership plans, trainer information, BMI calculator and a responsive design.",
-  technologies: ["HTML5", "CSS3", "JavaScript"],
-  live: "https://forge-fitness-zeta-seven.vercel.app",
-  github: "https://github.com/Yashve2003/forge-fitness",
-},
+    {
+      title: "Forge Fitness",
+      category: "Fitness / Gym Website",
+      image: "/projects/forge-fitness.png",
+      description:
+        "A modern gym website featuring fitness programs, membership plans, trainer information, BMI calculator and a responsive design.",
+      technologies: ["HTML5", "CSS3", "JavaScript"],
+      live: "https://forge-fitness-zeta-seven.vercel.app",
+      github: "https://github.com/Yashve2003/forge-fitness",
+    },
     {
       title: "Hawk QA Software",
       category: "Business Website",
@@ -23,16 +23,26 @@ function Projects() {
       live: "https://hawkqa.com/",
       github: "#",
     },
-{
-  title: "MyStore",
-  category: "Full-Stack / E-Commerce",
-  image: "/projects/my store.png",
-  description:
-    "A full-stack e-commerce platform featuring user authentication, product management, shopping cart, wishlist, order management, reviews, coupons and an admin dashboard.",
-  technologies: ["React", "JavaScript", "Node.js", "Express.js", "MongoDB", "JWT", "Responsive Design"],
-  live: "https://my-fullstack-frontend-yy26.onrender.com",
-  github: "https://github.com/Yashve2003/my-fullstack-website",
-},
+    {
+      title: "MyStore",
+      category: "Full-Stack / E-Commerce",
+      image: "/projects/my store.png",
+      description:
+        "A full-stack e-commerce platform featuring user authentication, product management, shopping cart, wishlist, order management, reviews, coupons and an admin dashboard.",
+      technologies: ["React", "JavaScript", "Node.js", "Express.js", "MongoDB", "JWT", "Responsive Design"],
+      live: "https://my-fullstack-frontend-yy26.onrender.com",
+      github: "https://github.com/Yashve2003/my-fullstack-website",
+    },
+    {
+      title: "NOIR.",
+      category: "Restaurant Website",
+      image: "/projects/noir.png",
+      description:
+        "A modern restaurant website featuring elegant dining experiences, menu highlights, table reservations and a premium responsive design.",
+      technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      live: "https://noir-restaurant-website-pi.vercel.app/",
+      github: "https://github.com/Yashve2003/noir-restaurant-website"
+    },
   ];
 
   return (
