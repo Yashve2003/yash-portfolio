@@ -9,7 +9,7 @@ function Projects() {
   image: "/projects/forge-fitness.png",
   description:
     "A modern gym website featuring fitness programs, membership plans, trainer information, BMI calculator and a responsive design.",
-  technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+  technologies: ["HTML5", "CSS3", "JavaScript"],
   live: "https://forge-fitness-zeta-seven.vercel.app",
   github: "https://github.com/Yashve2003/forge-fitness",
 },
@@ -19,7 +19,7 @@ function Projects() {
       image: "/projects/hawkqa.png",
       description:
         "A professional software testing company website with services, training pages and responsive layouts.",
-      technologies: ["HTML", "CSS", "Bootstrap", "JavaScript"],
+      technologies: ["HTML", "CSS", "Bootstrap", "JavaScript", "Responsive Design"],
       live: "https://hawkqa.com/",
       github: "#",
     },
@@ -29,7 +29,7 @@ function Projects() {
   image: "/projects/my store.png",
   description:
     "A full-stack e-commerce platform featuring user authentication, product management, shopping cart, wishlist, order management, reviews, coupons and an admin dashboard.",
-  technologies: ["React", "JavaScript", "Node.js", "Express.js", "MongoDB", "JWT"],
+  technologies: ["React", "JavaScript", "Node.js", "Express.js", "MongoDB", "JWT", "Responsive Design"],
   live: "https://my-fullstack-frontend-yy26.onrender.com",
   github: "https://github.com/Yashve2003/my-fullstack-website",
 },
