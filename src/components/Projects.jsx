@@ -3,16 +3,16 @@ import { motion } from "framer-motion";
 
 function Projects() {
   const projects = [
-    {
-      title: "Dandelion",
-      category: "Fashion / E-Commerce",
-      image: "/projects/dandelion.png",
-      description:
-        "A modern clothing website with product collections, responsive design and interactive UI.",
-      technologies: ["React", "JavaScript", "CSS", "Bootstrap"],
-      live: "https://dandelionbyamrit.com/home.html",
-      github: "#",
-    },
+{
+  title: "Forge Fitness",
+  category: "Fitness / Gym Website",
+  image: "/projects/forge-fitness.png",
+  description:
+    "A modern gym website featuring fitness programs, membership plans, trainer information, BMI calculator and a responsive design.",
+  technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+  live: "https://forge-fitness-zeta-seven.vercel.app",
+  github: "https://github.com/Yashve2003/forge-fitness",
+},
     {
       title: "Hawk QA Software",
       category: "Business Website",
@@ -23,16 +23,16 @@ function Projects() {
       live: "https://hawkqa.com/",
       github: "#",
     },
-    {
-      title: "Synchrony",
-      category: "Healthcare Website",
-      image: "/projects/synchrony.jpg",
-      description:
-        "A modern healthcare website with services, team sections, testimonials and animated content.",
-      technologies: ["React", "JavaScript", "CSS", "AOS"],
-      live: "#",
-      github: "#",
-    },
+{
+  title: "MyStore",
+  category: "Full-Stack / E-Commerce",
+  image: "/projects/my store.png",
+  description:
+    "A full-stack e-commerce platform featuring user authentication, product management, shopping cart, wishlist, order management, reviews, coupons and an admin dashboard.",
+  technologies: ["React", "JavaScript", "Node.js", "Express.js", "MongoDB", "JWT"],
+  live: "https://my-fullstack-frontend-yy26.onrender.com",
+  github: "https://github.com/Yashve2003/my-fullstack-website",
+},
   ];
 
   return (
